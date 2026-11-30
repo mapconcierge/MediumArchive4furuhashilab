@@ -20599,6 +20599,18 @@
     "title": "TEDxの始まりin JAPAN",
     "updated_at": "2026-08-17T08:50:29+09:00"
   },
+  "d197eb3590df": {
+    "archived_at": "2026-11-30T13:01:13+00:00",
+    "author": "USUI CHIHANA",
+    "content_hash": "sha256:c4a0e555f2bd3dcea29d877cc4d894fbdd71ce3d75cfa56192bff8d9fd680d83",
+    "medium_url": "https://medium.com/furuhashilab/%E7%B6%9A-blender%E3%81%A7%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E4%BD%9C%E6%88%90-part1-%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B31%E9%80%B1%E5%A0%B1-d197eb3590df",
+    "path": "posts/2026/2026-11-30-続blenderでアニメーション作成part1デザイン1週報.md",
+    "published_at": "2026-11-30T02:56:43+00:00",
+    "source": "track_a",
+    "tags": [],
+    "title": "続・Blenderでアニメーション作成！Part1【デザイン1週報】",
+    "updated_at": "2026-11-30T13:01:13+00:00"
+  },
   "d1c06eccd5ea": {
     "archived_at": "2026-08-17T08:33:44+09:00",
     "author": "Naoki Ito",
@@ -23385,14 +23397,14 @@
   "eaf1e2cb58d9": {
     "archived_at": "2026-11-29T11:35:58+00:00",
     "author": "INADA YUKA",
-    "content_hash": "sha256:85ec80b3c82c0eb56e8f6d0eca368c8dd180b8dab534b228b0713ddbad3e335c",
+    "content_hash": "sha256:24fa85818b5cc8e4527bad077fb06c1d2cb984b9fa61357f479d8017291fb8ee",
     "medium_url": "https://medium.com/furuhashilab/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B32-blender%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%B6%E4%BD%9C%E3%81%AE%E9%80%B2%E6%8D%97-eaf1e2cb58d9",
     "path": "posts/2026/2026-11-29-blenderアニメーション制作のつづき.md",
     "published_at": "2026-11-29T09:26:22+00:00",
     "source": "track_a",
     "tags": [],
     "title": "Blenderアニメーション制作のつづき",
-    "updated_at": "2026-11-29T11:35:58+00:00"
+    "updated_at": "2026-11-30T13:01:16+00:00"
   },
   "eb086f2a6d06": {
     "archived_at": "2026-08-17T08:57:35+09:00",

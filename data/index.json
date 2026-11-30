@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "guid": "d197eb3590df",
+      "title": "続・Blenderでアニメーション作成！Part1【デザイン1週報】",
+      "author": "USUI CHIHANA",
+      "author_username": "",
+      "path": "posts/2026/2026-11-30-続blenderでアニメーション作成part1デザイン1週報.md",
+      "medium_url": "https://medium.com/furuhashilab/%E7%B6%9A-blender%E3%81%A7%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E4%BD%9C%E6%88%90-part1-%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B31%E9%80%B1%E5%A0%B1-d197eb3590df",
+      "published_at": "2026-11-30T02:56:43+00:00",
+      "updated_at": "2026-11-30T13:01:13+00:00",
+      "tags": []
+    },
+    {
       "guid": "eaf1e2cb58d9",
       "title": "Blenderアニメーション制作のつづき",
       "author": "INADA YUKA",
@@ -8,7 +19,7 @@
       "path": "posts/2026/2026-11-29-blenderアニメーション制作のつづき.md",
       "medium_url": "https://medium.com/furuhashilab/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B32-blender%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%B6%E4%BD%9C%E3%81%AE%E9%80%B2%E6%8D%97-eaf1e2cb58d9",
       "published_at": "2026-11-29T09:26:22+00:00",
-      "updated_at": "2026-11-29T11:35:58+00:00",
+      "updated_at": "2026-11-30T13:01:16+00:00",
       "tags": []
     },
     {
