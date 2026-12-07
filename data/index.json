@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "guid": "138d0d1e4aad",
+      "title": "もう逃げない。動かすぞ横瀬ガチャ。",
+      "author": "Shota Arakawa",
+      "author_username": "",
+      "path": "posts/2026/2026-12-07-もう逃げない動かすぞ横瀬ガチャ.md",
+      "medium_url": "https://medium.com/furuhashilab/%E3%82%82%E3%81%86%E9%80%83%E3%81%92%E3%81%AA%E3%81%84-%E5%8B%95%E3%81%8B%E3%81%99%E3%81%9E%E6%A8%AA%E7%80%AC%E3%82%AC%E3%83%81%E3%83%A3-138d0d1e4aad",
+      "published_at": "2026-12-07T11:52:24+00:00",
+      "updated_at": "2026-12-07T12:48:53+00:00",
+      "tags": []
+    },
+    {
+      "guid": "8d5d2cbae701",
+      "title": "GeoGuessrに強いのは、AIか、人間か。",
+      "author": "Fuka Okamura",
+      "author_username": "",
+      "path": "posts/2026/2026-12-07-geoguessrに強いのはaiか人間か.md",
+      "medium_url": "https://medium.com/furuhashilab/fotoshi%E9%80%A3%E6%90%BA%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-8d5d2cbae701",
+      "published_at": "2026-12-07T07:17:21+00:00",
+      "updated_at": "2026-12-07T12:48:53+00:00",
+      "tags": []
+    },
+    {
+      "guid": "d200228a0b6e",
+      "title": "ふるはしくん！アニメーションへ！！",
+      "author": "Kanoko Fujiwara",
+      "author_username": "",
+      "path": "posts/2026/2026-12-06-ふるはしくんアニメーションへ.md",
+      "medium_url": "https://medium.com/furuhashilab/%E3%81%B5%E3%82%8B%E3%81%AF%E3%81%97%E3%81%8F%E3%82%93-%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%B8-d200228a0b6e",
+      "published_at": "2026-12-06T13:35:42+00:00",
+      "updated_at": "2026-12-07T12:48:55+00:00",
+      "tags": []
+    },
+    {
       "guid": "684848fa2ac9",
       "title": "アニメーション制作",
       "author": "Moe Anjo",
@@ -8,7 +41,7 @@
       "path": "posts/2026/2026-12-06-アニメーション制作.md",
       "medium_url": "https://medium.com/furuhashilab/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%B6%E4%BD%9C-684848fa2ac9",
       "published_at": "2026-12-06T11:17:09+00:00",
-      "updated_at": "2026-12-06T11:29:05+00:00",
+      "updated_at": "2026-12-07T12:48:57+00:00",
       "tags": []
     },
     {
