@@ -4,7 +4,7 @@ author: "Fuka Okamura"
 medium_url: "https://medium.com/furuhashilab/fotoshi%E9%80%A3%E6%90%BA%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-8d5d2cbae701"
 medium_guid: "8d5d2cbae701"
 published_at: "2026-12-07T07:17:21+00:00"
-updated_at: "2026-12-07T12:48:53+00:00"
+updated_at: "2026-12-08T13:59:34+00:00"
 archived_at: "2026-12-07T12:48:53+00:00"
 tags: []
 ---
@@ -64,7 +64,29 @@ AIは膨大な情報を処理できる一方で、人間は長年培ってきた
 
 #### グラレコ
 
-![](../../assets/images/2026-12-07-geoguessrに強いのはaiか人間か/003.png)![](https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=8d5d2cbae701)
+![](../../assets/images/2026-12-07-geoguessrに強いのはaiか人間か/003.png)
+
+**Fotoshi連携イベントについて**
+
+Fotoshiから提案のあった「Fotoshi × YouthMappers AGU Campus Photo Mapping Challenge」について、どうしようか。
+
+提案内容は、
+
+①30分のオンライン・ワークショップ、
+
+②60〜90分のキャンパス撮影チャレンジ（1人5か所、各2枚以上の写真をOpenStreetMapに紐付け）、
+
+③結果の振り返りセッション、という構成です。
+
+資料提供とリモートサポートはfotoshi側が担当し、現地運営をこちらが担う形です。
+
+YouthMappersメンバー内で参加意向を確認したところ、今年度中の実施では参加可能なのは9名中4名でした。
+
+そこで、YouthMappersメンバーに加えて古橋研究室のメンバー、特に新3年生を巻き込んで実施する方向を考えています。参加者が増えるほどキャンパスのカバー範囲が広がりますし、新3年生にとってはOSMの実地経験を得る機会にもなります。時期は1月中を想定しています。
+
+Fotoshi側には10月末に「内部で相談して連絡する」と返信したままになっているため、方向性が固まり次第、早めに返信したいと考えています。進め方についてご意見をいただけますでしょうか。
+
+![](https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=8d5d2cbae701)
 
 ---
 
