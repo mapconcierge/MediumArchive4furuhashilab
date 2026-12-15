@@ -352,14 +352,14 @@
   "094bbaca5e75": {
     "archived_at": "2026-12-14T18:40:00+00:00",
     "author": "Kanoko Fujiwara",
-    "content_hash": "sha256:da963a86f0da969a8465096fb3e5005bfff434de6782dae45f3c730f115a031b",
+    "content_hash": "sha256:2d6a9e18d89e774f9f5709bc381e8a091203dcbb217757a1782548467e260c57",
     "medium_url": "https://medium.com/furuhashilab/drone-territory-%E5%AE%89%E8%97%A4%E5%85%88%E7%94%9F%E3%81%B8%E3%81%AE%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6%E7%B5%B6%E8%B3%9B%E6%BA%96%E5%82%99%E4%B8%AD-%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B31-094bbaca5e75",
     "path": "posts/2026/2026-12-14-drone-territory-安藤先生へのプレゼンに向けて絶賛準備中ドローン1.md",
     "published_at": "2026-12-14T12:45:22+00:00",
     "source": "track_a",
     "tags": [],
     "title": "Drone Territory 安藤先生へのプレゼンに向けて絶賛準備中！［ドローン1］",
-    "updated_at": "2026-12-14T18:40:00+00:00"
+    "updated_at": "2026-12-15T22:46:57+00:00"
   },
   "0a208e4d2366": {
     "archived_at": "2026-08-17T08:12:56+09:00",
@@ -2776,6 +2776,18 @@
     "title": "タイ留学中のストーリーテリング",
     "updated_at": "2026-08-17T08:19:20+09:00"
   },
+  "254005d05e09": {
+    "archived_at": "2026-12-15T22:46:49+00:00",
+    "author": "Minato Tanabe",
+    "content_hash": "sha256:05c866e1e0d02631689e5e1ef01fa67062b8114f9b3e658a5b7e51ce322eff09",
+    "medium_url": "https://medium.com/furuhashilab/12%E6%9C%88%E3%83%8F%E3%83%83%E3%82%AB%E3%82%BD%E3%83%B3-%E6%A8%AA%E7%80%AC%E3%81%AE%E6%A3%AE%E3%81%AF%E7%9B%9B%E3%82%8A%E6%B2%A2%E5%B1%B1-254005d05e09",
+    "path": "posts/2026/2026-12-15-12月ハッカソン-横瀬の森は盛り沢山.md",
+    "published_at": "2026-12-15T11:53:25+00:00",
+    "source": "track_a",
+    "tags": [],
+    "title": "# 12月ハッカソン 横瀬の森は盛り沢山",
+    "updated_at": "2026-12-15T22:46:49+00:00"
+  },
   "254ddc1f1c45": {
     "archived_at": "2026-08-17T07:59:41+09:00",
     "author": "SATOAKI",
@@ -3527,6 +3539,22 @@
     ],
     "title": "他団体TEDx紹介第８弾",
     "updated_at": "2026-08-17T08:57:17+09:00"
+  },
+  "2b7aa006b408": {
+    "archived_at": "2026-12-15T22:46:51+00:00",
+    "author": "Taichi Furuhashi",
+    "content_hash": "sha256:318b346f02c76ac62821b3c2e0ec018659abd017347923c8a771b158a5be853b",
+    "medium_url": "https://medium.com/furuhashilab/we-have-joined-overture-maps-as-an-academic-member-2b7aa006b408",
+    "path": "posts/2026/2026-12-15-we-have-joined-overture-maps-as-an-academic-member.md",
+    "published_at": "2026-12-15T06:51:07+00:00",
+    "source": "track_a",
+    "tags": [
+      "open-data",
+      "overture-maps",
+      "taichifuruhashi"
+    ],
+    "title": "We have joined Overture Maps as an Academic Member.",
+    "updated_at": "2026-12-15T22:46:51+00:00"
   },
   "2ba549951579": {
     "archived_at": "2026-08-17T08:04:35+09:00",
@@ -8031,6 +8059,18 @@
     "title": "次世代版避難訓練④‐３",
     "updated_at": "2026-08-17T08:52:02+09:00"
   },
+  "54f579b45c60": {
+    "archived_at": "2026-12-15T22:46:53+00:00",
+    "author": "YUTO Watanabe",
+    "content_hash": "sha256:486b60f5df0b3f1d52afb30c9c0d8581cdb22e332bfbd569b068d872b07940cd",
+    "medium_url": "https://medium.com/furuhashilab/%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E9%83%A82-%E9%80%B1%E5%A0%B1-%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AE%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%BC%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF-54f579b45c60",
+    "path": "posts/2026/2026-12-15-ドローン部2-週報クリスマスのドローンショーの仕組み.md",
+    "published_at": "2026-12-15T03:05:21+00:00",
+    "source": "track_a",
+    "tags": [],
+    "title": "ドローン部2 週報｜クリスマスのドローンショーの仕組み",
+    "updated_at": "2026-12-15T22:46:53+00:00"
+  },
   "55047407f722": {
     "archived_at": "2026-08-17T08:12:58+09:00",
     "author": "YAMASAKI RITO",
@@ -9922,7 +9962,7 @@
   "668d22b6032a": {
     "archived_at": "2026-12-14T18:39:59+00:00",
     "author": "Hinako Terado",
-    "content_hash": "sha256:d158bd6a4f84c689b1c116757fb92018de6de22b8883a90bc6e2c5c9635a5603",
+    "content_hash": "sha256:eb8b58a16563ed2fb2bd5c08ab2eb86be49263abe7735b26915b4711000b0ccf",
     "medium_url": "https://medium.com/furuhashilab/%E3%83%9E%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E9%96%8B%E5%82%AC%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6-668d22b6032a",
     "path": "posts/2026/2026-12-14-マッピングイベント開催に向けて.md",
     "published_at": "2026-12-14T14:26:31+00:00",
@@ -9932,7 +9972,7 @@
       "youthmappersagu"
     ],
     "title": "マッピングイベント開催に向けて",
-    "updated_at": "2026-12-14T18:39:59+00:00"
+    "updated_at": "2026-12-15T22:46:56+00:00"
   },
   "66a43f71f4b2": {
     "archived_at": "2026-10-26T08:35:42+00:00",
@@ -11378,6 +11418,20 @@
     "tags": [],
     "title": "satoakiゼミ論最終発表",
     "updated_at": "2026-08-17T08:14:15+09:00"
+  },
+  "75776006d3b7": {
+    "archived_at": "2026-12-15T22:46:51+00:00",
+    "author": "村山結佳子",
+    "content_hash": "sha256:33ade98e87a410509816e88752be7d163e71dd6dda50000a2ea1928f4e58b487",
+    "medium_url": "https://medium.com/furuhashilab/%E3%82%BF%E3%82%A4%E7%95%99%E5%AD%A6%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3%E3%83%BC-in-phuket-75776006d3b7",
+    "path": "posts/2026/2026-12-15-タイ留学フィールドスタディー-in-phuket.md",
+    "published_at": "2026-12-15T05:34:34+00:00",
+    "source": "track_a",
+    "tags": [
+      "fieldwoek"
+    ],
+    "title": "タイ留学フィールドスタディー in Phuket",
+    "updated_at": "2026-12-15T22:46:51+00:00"
   },
   "757dda84d105": {
     "archived_at": "2026-08-17T08:39:36+09:00",
@@ -18229,14 +18283,14 @@
   "b6c53ee88f3b": {
     "archived_at": "2026-12-14T18:40:00+00:00",
     "author": "Mihiro Takizawa",
-    "content_hash": "sha256:16c919a4a5a0d892d50f76fcc1300d168a943cb415a452fed40bd3d6011002d2",
+    "content_hash": "sha256:1c1c24736e18174240aa45b50cf46944036a3701a6928fbc966763cc1212b9db",
     "medium_url": "https://medium.com/furuhashilab/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E9%83%A8%E9%80%B1%E5%A0%B1-b6c53ee88f3b",
     "path": "posts/2026/2026-12-14-デザイン部週報.md",
     "published_at": "2026-12-14T05:06:28+00:00",
     "source": "track_a",
     "tags": [],
     "title": "デザイン部週報",
-    "updated_at": "2026-12-14T18:40:00+00:00"
+    "updated_at": "2026-12-15T22:46:58+00:00"
   },
   "b73ae502aef": {
     "archived_at": "2026-08-17T08:35:19+09:00",
@@ -21808,6 +21862,18 @@
     "title": "ゼミ論2021 アドベントカレンダー報告",
     "updated_at": "2026-08-17T08:31:40+09:00"
   },
+  "db5913ebcee9": {
+    "archived_at": "2026-12-15T22:46:55+00:00",
+    "author": "REARA KATO",
+    "content_hash": "sha256:eb91f8ccf4b4370c99959c6da4f41be30d58f58663cc067c9f516ab7d9b2809f",
+    "medium_url": "https://medium.com/furuhashilab/youth-2%E9%80%B1%E5%A0%B1-%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%BF%82%E3%82%88%E3%82%8A-db5913ebcee9",
+    "path": "posts/2026/2026-12-14-youth-2週報-イベント係より.md",
+    "published_at": "2026-12-14T23:13:14+00:00",
+    "source": "track_a",
+    "tags": [],
+    "title": "youth 2週報　イベント係より",
+    "updated_at": "2026-12-15T22:46:55+00:00"
+  },
   "db6dff782acb": {
     "archived_at": "2026-08-17T08:36:04+09:00",
     "author": "Naoki Ito",
@@ -22297,6 +22363,18 @@
     ],
     "title": "乗用車でのストリートビュー撮影について考えてみる＠夏合宿in横瀬",
     "updated_at": "2026-08-17T08:49:35+09:00"
+  },
+  "e009c8eb574d": {
+    "archived_at": "2026-12-15T22:46:54+00:00",
+    "author": "AkiraMotoyoshi",
+    "content_hash": "sha256:eabceddbdf8d0cdf87c98586a6cfdcb07ba86d9520f7d485d3a54e0cfb101d89",
+    "medium_url": "https://medium.com/furuhashilab/%E6%A8%AA%E7%80%AC%E9%83%A8%E9%80%B1%E5%A0%B1-%E3%83%97%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%92%E3%81%8B%E3%81%A3%E3%81%93%E3%82%88%E3%81%8F%E3%81%97%E3%82%88%E3%81%86-e009c8eb574d",
+    "path": "posts/2026/2026-12-15-横瀬部週報プランターをかっこよくしよう.md",
+    "published_at": "2026-12-15T01:11:22+00:00",
+    "source": "track_a",
+    "tags": [],
+    "title": "【横瀬部週報】プランターをかっこよくしよう",
+    "updated_at": "2026-12-15T22:46:54+00:00"
   },
   "e02aa5025f0e": {
     "archived_at": "2026-08-17T08:16:23+09:00",
@@ -25658,14 +25736,14 @@
   "fc4fad1c7e6c": {
     "archived_at": "2026-12-14T18:40:00+00:00",
     "author": "Shota Arakawa",
-    "content_hash": "sha256:ee5ec6e8c98423dce82e1988b9635bcf425e3c9b2ccb685e75dcaa47ef58bd65",
+    "content_hash": "sha256:60450025b1d64178ba72fa2592634919707e3757a0eed24fb4e81e87a6cd43e1",
     "medium_url": "https://medium.com/furuhashilab/12-15v-f%E9%80%B1%E5%A0%B1-%E5%8F%A4%E6%A9%8B%E5%85%88%E7%94%9F%E3%81%AEsns%E3%81%A7%E6%9C%80%E8%BF%91%E8%A6%8B%E3%81%8B%E3%81%91%E3%82%8B%E3%82%A2%E3%83%AC%E3%81%AE%E5%8B%95%E7%94%BB%E7%89%88%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F-fc4fad1c7e6c",
     "path": "posts/2026/2026-12-14-1215vf週報古橋先生のsnsで最近見かけるアレの動画版作ってみた.md",
     "published_at": "2026-12-14T08:31:47+00:00",
     "source": "track_a",
     "tags": [],
     "title": "【12/15V&F週報】古橋先生のSNSで最近見かけるアレの動画版作ってみた。",
-    "updated_at": "2026-12-14T18:40:00+00:00"
+    "updated_at": "2026-12-15T22:46:58+00:00"
   },
   "fc6f86b532c2": {
     "archived_at": "2026-08-17T08:16:20+09:00",

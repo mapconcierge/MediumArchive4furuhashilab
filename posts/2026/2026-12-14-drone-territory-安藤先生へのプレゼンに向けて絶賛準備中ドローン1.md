@@ -4,7 +4,7 @@ author: "Kanoko Fujiwara"
 medium_url: "https://medium.com/furuhashilab/drone-territory-%E5%AE%89%E8%97%A4%E5%85%88%E7%94%9F%E3%81%B8%E3%81%AE%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6%E7%B5%B6%E8%B3%9B%E6%BA%96%E5%82%99%E4%B8%AD-%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B31-094bbaca5e75"
 medium_guid: "094bbaca5e75"
 published_at: "2026-12-14T12:45:22+00:00"
-updated_at: "2026-12-14T18:40:00+00:00"
+updated_at: "2026-12-15T22:46:57+00:00"
 archived_at: "2026-12-14T18:40:00+00:00"
 tags: []
 ---
@@ -34,7 +34,13 @@ tags: []
 
 #### グラレコ
 
+![](../../assets/images/2026-12-14-drone-territory-安藤先生へのプレゼンに向けて絶賛準備中ドローン1/001.png)![](../../assets/images/2026-12-14-drone-territory-安藤先生へのプレゼンに向けて絶賛準備中ドローン1/002.jpeg)
+
+人間の限界か、、
+
 #### 発表資料
+
+[Presentation\_1\_改訂版 2.pptx](https://1drv.ms/p/c/136afd256e4d20c8/IQBML42QKCRhQonhQDL1UNCsAae3ezIT_CHIieMQovjF_T0?e=m0oGqq)
 
 ![](https://medium.com/_/stat?event=post.clientViewed&referrerSource=full_rss&postId=094bbaca5e75)
 
