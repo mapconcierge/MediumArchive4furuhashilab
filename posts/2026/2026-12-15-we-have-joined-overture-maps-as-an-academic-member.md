@@ -4,7 +4,7 @@ author: "Taichi Furuhashi"
 medium_url: "https://medium.com/furuhashilab/we-have-joined-overture-maps-as-an-academic-member-2b7aa006b408"
 medium_guid: "2b7aa006b408"
 published_at: "2026-12-15T06:51:07+00:00"
-updated_at: "2026-12-15T22:46:51+00:00"
+updated_at: "2026-12-16T14:00:29+00:00"
 archived_at: "2026-12-15T22:46:51+00:00"
 tags: ["open-data", "overture-maps", "taichifuruhashi"]
 ---
@@ -16,6 +16,8 @@ tags: ["open-data", "overture-maps", "taichifuruhashi"]
 *（日本語版は記事の後半にあります。 The Japanese version follows in the second half of this post.）*
 
 Today, Aoyama Gakuin University (Lead contact: Prof. Taichi Furuhashi, School of Global Studies and Collaboration) has joined the [Overture Maps Foundation](https://overturemaps.org/) as an academic member, announced in Overture’s [press release](https://overturemaps.org/announcements/2026/overture-maps-foundation-welcomes-new-members-introduces-new-model-for-industry-collaboration). This post explains why a university laboratory decided to take part in building open map data infrastructure — and what we hope to contribute from Japan.
+
+[Celebrating 4 years with new members: Why Companies Are Joining Overture - Overture Maps Foundation](https://overturemaps.org/blog/2026/celebrating-4-years-with-new-members-why-companies-are-joining-overture/)
 
 At Aoyama Gakuin University, our laboratory teaches geospatial information science through open data and open tools. Students learn mapping not only from textbooks, but by editing [OpenStreetMap](https://www.openstreetmap.org/), building [3D city models from Japan’s PLATEAU](https://www.mlit.go.jp/plateau/) data, and joining disaster-response mapping when earthquakes and floods strike. In that daily practice, one lesson comes up again and again: a map is only as useful as the data underneath it — and data is only useful when it can be trusted, maintained, and built upon by others.
 
@@ -54,6 +56,8 @@ Openness, treated as infrastructure, compounds. We are glad to be part of buildi
 *なぜ大学が地図データ財団に参加するのか*
 
 本日、青山学院大学（担当：地球社会共生学部 古橋）は[Overture Maps Foundation](https://overturemaps.org/)にアカデミックメンバーとして正式加盟しました。発表の詳細はOvertureの[プレスリリース](https://overturemaps.org/announcements/2026/overture-maps-foundation-welcomes-new-members-introduces-new-model-for-industry-collaboration)をご覧ください。この記事では、大学の研究室がオープンな地図データ基盤づくりに参加する理由と、日本から貢献したいことを書きます。
+
+[Celebrating 4 years with new members: Why Companies Are Joining Overture - Overture Maps Foundation](https://overturemaps.org/blog/2026/celebrating-4-years-with-new-members-why-companies-are-joining-overture/)
 
 青山学院大学・古橋研究室では、オープンデータとオープンツールを使って地理空間情報科学を教えています。学生は教科書だけでなく、[OpenStreetMap](https://www.openstreetmap.org/)を編集し、日本の[PLATEAU](https://www.mlit.go.jp/plateau/)データから3D都市モデルを作り、地震や洪水の際には災害対応マッピングに参加して地図を学びます。その日常の中で繰り返し実感するのは、地図の有用性はその下にあるデータで決まること、そしてデータは、信頼でき、維持され、他者が積み重ねられるものでなければ役に立たない、ということです。
 
