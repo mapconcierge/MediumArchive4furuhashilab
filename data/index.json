@@ -1,6 +1,74 @@
 {
   "posts": [
     {
+      "guid": "be1aca87e02e",
+      "title": "メークロン鉄道市場への旅",
+      "author": "Marika Kawase",
+      "author_username": "",
+      "path": "posts/2026/2026-12-26-メークロン鉄道市場への旅.md",
+      "medium_url": "https://medium.com/furuhashilab/%E3%83%A1%E3%83%BC%E3%82%AF%E3%83%AD%E3%83%B3%E9%89%84%E9%81%93%E5%B8%82%E5%A0%B4%E3%81%B8%E3%81%AE%E6%97%85-be1aca87e02e",
+      "published_at": "2026-12-26T04:14:28+00:00",
+      "updated_at": "2026-12-26T09:30:47+00:00",
+      "tags": [
+        "2026",
+        "bangkok",
+        "storytelling",
+        "field-study",
+        "thailand"
+      ]
+    },
+    {
+      "guid": "77974c09d4cc",
+      "title": "バンコクの肺を走る",
+      "author": "Mizuki Natori",
+      "author_username": "",
+      "path": "posts/2026/2026-12-25-バンコクの肺を走る.md",
+      "medium_url": "https://medium.com/furuhashilab/%E3%83%90%E3%83%B3%E3%82%B3%E3%82%AF%E3%81%AE%E8%82%BA%E3%82%92%E8%B5%B0%E3%82%8B-77974c09d4cc",
+      "published_at": "2026-12-25T12:25:47+00:00",
+      "updated_at": "2026-12-26T09:30:49+00:00",
+      "tags": [
+        "storytelling",
+        "thailand",
+        "bangkok",
+        "2026",
+        "field-study"
+      ]
+    },
+    {
+      "guid": "7e5df0975659",
+      "title": "カセ生の「庭」まであえて徒歩で。真昼のバンコク4.4km / เดินเท้าไป 「สวนหลังบ้าน」 ของเด็กเกษตร ฝ่าแดดเที่ยงกรุงเทพฯ 4.4 กม.",
+      "author": "RUKA KANEHARA",
+      "author_username": "",
+      "path": "posts/2026/2026-12-25-カセ生の庭まであえて徒歩で真昼のバンコク44km-เดนเทาไป-สวนหลงบาน-ของเดกเกษตร-ฝาแด.md",
+      "medium_url": "https://medium.com/furuhashilab/%E3%82%AB%E3%82%BB%E7%94%9F%E3%81%AE-%E5%BA%AD-%E3%81%BE%E3%81%A7%E3%81%82%E3%81%88%E3%81%A6%E5%BE%92%E6%AD%A9%E3%81%A7-%E7%9C%9F%E6%98%BC%E3%81%AE%E3%83%90%E3%83%B3%E3%82%B3%E3%82%AF4-4km-%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B9%84%E0%B8%9B-%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%A9%E0%B8%95%E0%B8%A3-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%94%E0%B8%94%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AF-4-4-%E0%B8%81%E0%B8%A1-7e5df0975659",
+      "published_at": "2026-12-25T12:20:54+00:00",
+      "updated_at": "2026-12-26T09:30:52+00:00",
+      "tags": [
+        "bangkok",
+        "storytelling",
+        "2026",
+        "thailand",
+        "field-study"
+      ]
+    },
+    {
+      "guid": "11dcbc38fecd",
+      "title": "タイ留学フィールドスタディ in Chiang Mai",
+      "author": "AYA",
+      "author_username": "",
+      "path": "posts/2026/2026-12-25-タイ留学フィールドスタディ-in-chiang-mai.md",
+      "medium_url": "https://medium.com/furuhashilab/%E3%82%BF%E3%82%A4%E7%95%99%E5%AD%A6%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3-in-chiang-mai-11dcbc38fecd",
+      "published_at": "2026-12-25T12:15:36+00:00",
+      "updated_at": "2026-12-26T09:30:53+00:00",
+      "tags": [
+        "thailand",
+        "field-study",
+        "chiang-mai",
+        "2026",
+        "storytelling"
+      ]
+    },
+    {
       "guid": "491a04ecc47e",
       "title": "横瀬町の「地形と産業の地図」",
       "author": "Moe Anjo",
